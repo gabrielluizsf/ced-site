@@ -9,7 +9,7 @@ const pt = {
     platforms: 'Para Linux e Windows',
   },
   showcase: {
-    title: 'Sete temas, uma janela',
+    title: 'Oito temas, uma janela',
     lead: 'Fotos do próprio editor. Escolha uma tela e um tema: o site muda junto.',
     picker: 'Tema',
     view: 'Tela',
@@ -71,7 +71,7 @@ const en: Dictionary = {
     platforms: 'For Linux and Windows',
   },
   showcase: {
-    title: 'Seven themes, one window',
+    title: 'Eight themes, one window',
     lead: 'Pictures of the editor itself. Pick a screen and a theme: the page changes with it.',
     picker: 'Theme',
     view: 'Screen',
