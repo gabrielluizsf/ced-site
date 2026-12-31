@@ -16,7 +16,7 @@ export function Header() {
           <a href="#app">{t.nav.app}</a>
           <a href="#features">{t.nav.features}</a>
           <a href="#extensions">{t.nav.extensions}</a>
-          {REPO_URL && <a href={REPO_URL} rel="noreferrer">GitHub</a>}
+          {REPO_URL && <a href={REPO_URL} target="_blank" rel="noopener noreferrer">GitHub</a>}
         </nav>
         <LanguageSwitch />
         <a className="button small" href="#install">{t.nav.install}</a>
