@@ -17,7 +17,7 @@ const pt = {
     alt: {
       editor: 'O Ced com um arquivo Rust aberto, a árvore de arquivos e o terminal com a saída do programa',
       agents: 'Grafo ao vivo com quatro agentes de IA, as mensagens entre eles e as etapas da tarefa',
-      extensions: 'Ajustes do Ced: temas, campo para instalar uma extensão e as extensões Git, Docker e Agents',
+      extensions: 'Tela de extensões do Ced: campo para instalar, a lista com chaves para ligar e desligar e as permissões da extensão Git',
     },
   },
   features: {
@@ -79,7 +79,7 @@ const en: Dictionary = {
     alt: {
       editor: 'Ced with a Rust file open, the file tree and the terminal showing the program’s output',
       agents: 'Live graph of four AI agents, the messages between them and the steps of the task',
-      extensions: 'Ced settings: themes, a field to install an extension and the Git, Docker and Agents extensions',
+      extensions: 'Ced’s extensions screen: a field to install one, the list with on/off switches and the Git extension’s permissions',
     },
   },
   features: {
