@@ -44,7 +44,7 @@ export function Install() {
             <InstallPanel key={system.id} {...system} intro={t.install[system.id]} hidden={active !== null && active !== i} />
           ))}
         </div>
-        {REPO_URL && <p className="releases"><a href={`${REPO_URL}/releases`} rel="noreferrer">{t.install.releases}</a></p>}
+        {REPO_URL && <p className="releases"><a href={`${REPO_URL}/releases`} target="_blank" rel="noopener noreferrer">{t.install.releases}</a></p>}
       </div>
     </section>
   );
