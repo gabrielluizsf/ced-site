@@ -8,10 +8,11 @@ function safeUrl(value: string | undefined): string {
   return (url.origin + url.pathname).replace(/\/+$/, '');
 }
 
-export const SITE_URL =
-  safeUrl(process.env.NEXT_PUBLIC_SITE_URL) ||
-  safeUrl(process.env.SITE_FALLBACK_URL) ||
-  'http://localhost:3000';
+/**
+ * The one public address: canonical link, sitemap and install commands.
+ * Not taken from Vercel, which reports the shortest domain, even one that only redirects.
+ */
+export const SITE_URL = safeUrl(process.env.NEXT_PUBLIC_SITE_URL) || 'https://ced-code-editor.vercel.app';
 
 /** GitHub repository as "owner/name". */
 const repo = process.env.NEXT_PUBLIC_REPO || 'gabrielluizsf/ced';
