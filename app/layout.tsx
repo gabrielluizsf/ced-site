@@ -13,7 +13,7 @@ import '@/styles/install.css';
 import '@/styles/motion.css';
 
 const title = `Ced — ${MOTTO}`;
-const description = 'Code editor for Linux and Windows, built in Rust, with LSP, an embedded terminal, 7 themes, TypeScript extensions and a live view of your AI agents.';
+const description = 'Code editor for Linux and Windows, built in Rust, with LSP, an embedded terminal, 8 themes, TypeScript extensions and a live view of your AI agents.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
