@@ -24,7 +24,7 @@ test('the page may be indexed', () => {
   assert.doesNotMatch(read('robots.txt'), /^Disallow: \S/m);
 });
 
-test('robots.txt leads to a sitemap that lists the public address', () => {
+test('robots.txt leads to a sitemap that lists both pages', () => {
   assert.ok(read('robots.txt').includes(`Sitemap: ${SITE}/sitemap.xml`));
-  assert.deepEqual([...read('sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]), [SITE]);
+  assert.deepEqual([...read('sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]), [SITE, `${SITE}/pt`]);
 });
