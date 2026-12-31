@@ -5,7 +5,8 @@
   "engines": { "node": ">=20.9.0" },
   "scripts": {
     "build": "next build && node scripts/inject-csp.mjs",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.mjs"
   },
   "dependencies": {
     "next": "16.5.3",
