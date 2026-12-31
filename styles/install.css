@@ -1,0 +1,13 @@
+.install { border: 1px solid var(--line); border-radius: 8px; background: var(--panel); overflow: hidden; }
+.tabs { display: flex; border-bottom: 1px solid var(--line); }
+.tabs button { background: none; border: 0; border-top: 2px solid transparent; padding: 10px 22px; font: 14px var(--mono); color: var(--muted); }
+.tabs button[aria-selected="true"] { background: var(--bg); color: var(--fg); border-top-color: var(--accent); }
+.tabs button:focus-visible { outline-offset: -3px; }
+.panel { padding: 20px; background: var(--bg); }
+.panel[hidden] { display: none; }
+.panel > p { color: var(--muted); margin-bottom: 8px; }
+.panel > a { font-size: 14px; }
+.command { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; padding: 10px 10px 10px 16px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); }
+.command pre { flex: 1; min-width: 0; font: 14px/1.6 var(--mono); white-space: pre-wrap; overflow-wrap: anywhere; }
+.releases { margin-top: 16px; font-size: 14px; }
+@media (max-width: 540px) { .command { flex-direction: column; align-items: stretch; } }
