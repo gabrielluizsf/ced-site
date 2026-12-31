@@ -6,10 +6,11 @@ import { Hero } from '@/components/Hero';
 import { Install } from '@/components/Install';
 import { LocaleProvider } from '@/components/LocaleProvider';
 import { Showcase } from '@/components/Showcase';
+import type { Locale } from '@/lib/dictionary';
 
-export default function Page() {
+export function Home({ locale }: { locale: Locale }) {
   return (
-    <LocaleProvider>
+    <LocaleProvider locale={locale}>
       <div id="top" />
       <Header />
       <main id="main" tabIndex={-1}>
