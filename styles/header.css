@@ -1,0 +1,14 @@
+.header { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--panel) 94%, transparent); border-bottom: 1px solid var(--line); backdrop-filter: blur(8px); }
+.header-row { display: flex; align-items: center; gap: 16px; min-height: 56px; }
+.brand { display: flex; align-items: center; gap: 8px; margin-right: auto; font: 700 16px var(--mono); color: var(--accent); text-decoration: none; }
+.brand-orb { width: 28px; height: 28px; }
+.nav { display: flex; gap: 24px; margin-right: 12px; font: 13px var(--mono); }
+.nav a { color: var(--muted); text-decoration: none; }
+.nav a:hover { color: var(--accent); }
+.lang { display: flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.lang button { background: none; border: 0; padding: 4px 10px; font: 12px var(--mono); color: var(--muted); }
+.lang button[aria-pressed="true"] { background: color-mix(in srgb, var(--panel), var(--accent) 28%); color: var(--fg); }
+.lang button:focus-visible { outline-offset: -2px; }
+.skip { position: absolute; left: 8px; top: -60px; background: var(--panel); padding: 8px 12px; border-radius: 8px; }
+.skip:focus { top: 8px; }
+@media (max-width: 760px) { .nav { display: none; } .header-row { gap: 10px; } }
