@@ -15,6 +15,7 @@ const rows: string[][] = [
   ['crimson', 'Crimson', '#150a0d', '#1f1015', '#ffe3e6', '#9a6b73', '#ff3d57', '#ff9d5c', '#ff6b81', '#ffd166', '#ff3d57', '#ffd166', '#ff9d5c', '#7d4a53', '#ff9d5c', '#ffb3be'],
   ['violet', 'Violet', '#110c1b', '#19112a', '#ece4ff', '#8573a8', '#a78bfa', '#34d399', '#fb7185', '#fbbf24', '#a78bfa', '#86efac', '#fbbf24', '#5e4f80', '#34d399', '#c4b5fd'],
   ['paper', 'Paper', '#f5f2ea', '#ebe6d9', '#1d2733', '#7a8594', '#0a7a55', '#b45309', '#c62828', '#b45309', '#0a7a55', '#9a6700', '#b45309', '#8a95a3', '#0369a1', '#1d4ed8'],
+  ['carbon', 'Carbon', '#101112', '#18191b', '#e8e9eb', '#8b8f96', '#78a9ff', '#3ddbd9', '#ff6b72', '#f1c21b', '#be95ff', '#6fdc8c', '#ffab6b', '#70757d', '#3ddbd9', '#82b1ff'],
 ];
 
 export const THEMES: Theme[] = rows.map(
