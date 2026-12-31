@@ -1,5 +1,9 @@
 // Every user-facing string, in both languages.
 const pt = {
+  meta: {
+    title: 'Ced — Editor de código para Linux e Windows',
+    description: 'Editor de código para Linux e Windows, feito em Rust, com LSP, terminal embutido, 8 temas, extensões em TypeScript e seus agentes de IA ao vivo.',
+  },
   nav: { app: 'O app', features: 'Recursos', extensions: 'Extensões', install: 'Instalar', language: 'Idioma', main: 'Principal', skip: 'Pular para o conteúdo' },
   hero: {
     kicker: 'SISTEMA ONLINE',
@@ -62,6 +66,10 @@ const pt = {
 export type Dictionary = typeof pt;
 
 const en: Dictionary = {
+  meta: {
+    title: 'Ced — The code editor you make your own',
+    description: 'Code editor for Linux and Windows, built in Rust, with LSP, an embedded terminal, 8 themes, TypeScript extensions and a live view of your AI agents.',
+  },
   nav: { app: 'The app', features: 'Features', extensions: 'Extensions', install: 'Install', language: 'Language', main: 'Main', skip: 'Skip to content' },
   hero: {
     kicker: 'SYSTEM ONLINE',
