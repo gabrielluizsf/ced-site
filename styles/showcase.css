@@ -1,0 +1,15 @@
+.picker { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.picker button { display: flex; align-items: center; gap: 8px; padding: 6px 12px 6px 6px; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; font: 13px var(--mono); }
+.picker button[aria-pressed="true"] { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+.swatch { display: flex; align-items: end; gap: 3px; width: 28px; height: 22px; padding: 4px; border: 1px solid; border-radius: 5px; }
+.swatch span { width: 8px; height: 5px; border-radius: 2px; }
+.pickers { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; margin-bottom: 18px; }
+.pickers .picker { margin-bottom: 0; }
+.views { display: flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.views button { background: none; border: 0; padding: 8px 18px; font: 14px var(--mono); color: var(--muted); }
+.views button + button { border-left: 1px solid var(--line); }
+.views button[aria-pressed="true"] { background: color-mix(in srgb, var(--panel), var(--accent) 28%); color: var(--fg); }
+.views button:focus-visible { outline-offset: -3px; }
+.window { border: 1px solid color-mix(in srgb, var(--line), var(--accent) 35%); border-radius: 12px; overflow: hidden; background: var(--panel); box-shadow: 0 0 90px -30px color-mix(in srgb, var(--accent), transparent 45%), 0 30px 80px -40px #0008; }
+.window img { display: block; width: 100%; height: auto; }
+@media (max-width: 540px) { .views { width: 100%; } .views button { flex: 1; padding-inline: 6px; } }
